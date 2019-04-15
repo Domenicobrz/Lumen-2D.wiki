@@ -1,5 +1,3 @@
-Home
-======
 Lumen-2D is a renderer combining light transport simulation & the canvas API with a set of easy to extend scripts, giving as much artistic freedom as possible to the developer using it 
 
 How to use
