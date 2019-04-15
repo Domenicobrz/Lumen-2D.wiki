@@ -1,4 +1,5 @@
 The Globals Object encapsulates many options you can feed to the renderer before it starts tracing photons
+
 Here follows an explanation of all the settings divided by category
 
 ### Samping
