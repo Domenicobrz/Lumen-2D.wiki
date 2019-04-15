@@ -24,7 +24,7 @@ import  { LambertMaterial }  from  "./material/lambert.js";
 import  { LambertEmitterMaterial }  from  "./material/lambertEmitter.js";
 
 /* this function will be called before rendering starts, every primitive 
-   added to the scene object will rendered */
+   added to the scene object will be rendered */
 function  createScene(scene,  workerData,  motionBlurT,  ctx,  frameNumber)  {
     createWorldBounds(scene);
     
