@@ -43,7 +43,7 @@ function  createScene(scene,  workerData,  motionBlurT,  ctx,  frameNumber)  {
    (assuming Globals.WORLD_SIZE is set to 20) the box
    is comprised of four edges, they act as "walls" and makes 
    it possible for light rays to bounce around on them when 
-   a light ray is fired from the light sources */
+   a light ray is fired from a light source */
 function  createWorldBounds(scene)  {
     let edgeMaterial =  new  LambertMaterial({ opacity:  1  });
     let tbound =  11;
